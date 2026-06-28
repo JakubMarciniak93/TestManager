@@ -1,0 +1,10 @@
+test_plan_id: TP-0001
+history:
+- version: 1
+  changed_at: '2026-06-28T15:28:48'
+  changed_by:
+    name: Jakub Marciniak
+    email: jakub.marciniak.app@gmail.com
+  change_type: created
+  summary: Initial test plan created
+  changes: []

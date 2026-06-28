@@ -1,0 +1,19 @@
+id: TEST-002
+title: Test number 2 for check
+type: manual
+priority: medium
+status: active
+version: 1
+tags:
+- critical-path
+requirements:
+- Requirements for TEST-002
+preconditions:
+- Preconditions for TEST-002
+steps:
+- number: 1
+  action: Action 1 for TEST-002
+  expected_result: Results 1 for TEST-002
+- number: 2
+  action: Action 2 for TEST-002
+  expected_result: Results 2 for TEST-002

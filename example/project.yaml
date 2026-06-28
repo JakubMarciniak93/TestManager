@@ -1,0 +1,11 @@
+schema_version: 1
+project:
+  id: example
+  name: example_project
+  description: This is example project.
+settings:
+  test_case_id_prefix: TC
+  default_language: en
+  history_enabled: true
+  executions_enabled: true
+  attachments_enabled: true

@@ -1,0 +1,22 @@
+id: TEST-001
+title: First Test for Check
+type: manual
+priority: medium
+status: active
+version: 1
+tags:
+- ui
+requirements:
+- Requirement for TEST-001
+preconditions:
+- Preconditions for TEST-001
+steps:
+- number: 1
+  action: Action 1 for test TEST-001
+  expected_result: Excepted Results 1 for TEST-001
+- number: 2
+  action: Action 2 for test TEST-001
+  expected_result: Excepted Results 2 for TEST-001
+- number: 3
+  action: Action 3 for test TEST-001
+  expected_result: Excepted Results 3 for TEST-001

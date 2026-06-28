@@ -1,0 +1,17 @@
+tags:
+- id: smoke
+  name: Smoke
+  description: Basic set of tests used for quick validation.
+  status: active
+- id: regression
+  name: Regression
+  description: Tests used to verify that existing functionality still works.
+  status: active
+- id: ui
+  name: UI
+  description: Tests related to user interface.
+  status: active
+- id: critical-path
+  name: Critical Path
+  description: Tests covering critical user or system paths.
+  status: active

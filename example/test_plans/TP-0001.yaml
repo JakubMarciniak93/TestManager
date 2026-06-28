@@ -1,0 +1,25 @@
+id: TP-0001
+name: Test Plan 1 for check
+description: Test plan for check
+release: 0.0.1
+build: 0.0.1
+status: active
+version: 1
+created:
+  by:
+    name: Jakub Marciniak
+    email: jakub.marciniak.app@gmail.com
+  at: '2026-06-28T15:28:48'
+filters_used:
+  search: null
+  tag: null
+  requirement: null
+  priority: null
+  status: active
+test_cases:
+- test_case_id: TEST-001
+  test_case_version: 1
+  title: First Test for Check
+- test_case_id: TEST-002
+  test_case_version: 1
+  title: Test number 2 for check
